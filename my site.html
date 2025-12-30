@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <!-- Marquiz script start -->
+<script>
+(function(w, d, s, o){
+  var j = d.createElement(s); j.async = true; j.src = '//script.marquiz.ru/v2.js';j.onload = function() {
+    if (document.readyState !== 'loading') Marquiz.init(o);
+    else document.addEventListener("DOMContentLoaded", function() {
+      Marquiz.init(o);
+    });
+  };
+  d.head.insertBefore(j, d.head.firstElementChild);
+})(window, document, 'script', {
+    host: '//quiz.marquiz.ru',
+    region: 'ru',
+    id: '694a65d294d2b6001921deee',
+    autoOpen: false,
+    autoOpenFreq: 'once',
+    openOnExit: false,
+    disableOnMobile: false
+  }
+);
+</script>
+<!-- Marquiz script end -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Гойда</title>
+    <meta name="description" content="Пример полноценного сайта на HTML">
+    <style>
+        * {
+            margin: 0;
+            padding: 9;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: black;
+            background-color: darkred;
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        header {
+            background-color: black;
+            color: red;
+            padding: 1rem 0;
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 1.5rem;
+        }
+        .nav-links a {
+            color: greenyellow;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        .nav-links a:hover {
+            color: sandybrown;
+        }
+        main {
+            padding: 2rem 0;
+        }
+        section {
+            margin-bottom: 2rem;
+            background-color: whitesmoke;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        h1, h2, h3 {
+            margin-bottom: 1rem;
+            color: #2c3e50;
+        }
+        p {
+            margin-bottom: 1rem;
+        }
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 1.5rem 0;
+            margin-top: 2rem;
+        }
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                text-align: center;
+            }
+            .nav-links {
+                margin-top: 1rem;
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+   
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">ООО "За мир Без гоев"</div>
+                <ul class="nav-links">
+                    <li><a href="#home">ZOV</a></li>
+                    <li><a href="#about">Zа наших</a></li>
+                    <li><a href="#services">Заключить контракт на СВО</a></li>
+                    <li><a href="#contact">Договорнячок</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="home">
+            <h1>Добро пожаловать под Бахмут!</h1>
+            <p>Это пример непредвзятого источника о политических сведениях.</p>
+            <a href="#services" class="button">Узнать больше</a>
+        </section>
+
+        <section id="about">
+            <h2>О нас</h2>
+            <p>Мы — ЧВК "Вагнер", которая занимается разработкой качественных полей для приготовления свинины на углях (потужно). Наша миссия — помогать очищать мир от шовинизма.</p>
+            <p>С 2022 года мы реализовали более 1488 хохлов для [ДАННЫЕ УДАЛЕНЫ] .</p>
+        </section>
+
+        <section id="services">
+            <h2>Наши услуги</h2>
+            <ul>
+                <li><a href="file:///C:/Users/kvsor/OneDrive/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B/Pyton/programs/organizovat%20shturm.html">Организовать штурм</a></li>
+                <li>Ковровая бомбардировка напалмом</li>
+                <li><a href="file:///C:/Users/kvsor/OneDrive/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B/Pyton/programs/kiev%20za%20tri%20dnya.html">Киев за 3 дня</a></li>
+                <li>Поставка оружия в Ирак</li>
+                <li>Поддержка диверсий во Львове</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Написать Сталину</h2>
+            <form>
+                <div>
+                    <label for="name">Имя:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div>
+                     <label for="name">Звание:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div>    
+                    <label for="email">Почта:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div>
+                    <label for="message">Содержание:</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+                </div>
+                <button type="submit">Отправиться на принудительные работы</button> 
+                <button type="submit">Заключить контракт с минобороны</button>
+
+            </form>
+        </section>
+    </main>
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 ООО "За мир Без гоев". Все конфидециальные данные уже у президента.</p>
+            <p>Адрес: ул. Ленина, 123, Сталинград, СССР</p>
+            <p>Телефон: 49576 | Почта: «Союзпечать»</p>
+        </div>
+        <iframe src="http://www.staggeringbeauty.com/" style="border: 1px inset #ddd" width="498" height="598"></iframe>
+    </footer>
+    <script>(function(t, p) {window.Marquiz ? Marquiz.add([t, p]) : document.addEventListener('marquizLoaded', function() {Marquiz.add([t, p])})})('Widget', {id: '694a65d294d2b6001921deee', position: 'left', delay: 10, disableOnMobile: true, disableIfClosed: true, gradientEnabled: true, gradientColor: '#00ff4c', gradientIntensity: 43, autoOpen: 10})</script>
+</body>
+</html>
